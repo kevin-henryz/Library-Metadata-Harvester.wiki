@@ -14,7 +14,7 @@ The Library Metadata Harvester is a versatile cross-platform desktop application
 
 ## Installation
 
-- If you would like to refer to more detailed instructions, check out the [Installation Manual](https://github.com/kevin-henryz/Library-Metadata-Harvester/wiki/Installation-Manual#installation) for more detailed instructions.
+- If you would like to refer to more detailed instructions, check out the [Installation Manual](https://github.com/kevin-henryz/Library-Metadata-Harvester/wiki/Installation-Manual#installation).
 
 ### Prerequisites
 

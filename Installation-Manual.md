@@ -37,7 +37,13 @@
    - The executable will be located in the `dist` directory after the script completes.
 
 6. **Open the Application:**
-   - Double click on the `app` in the `dist` folder, and your application will open.
+   - Navigate to the `dist` directory in the terminal, and execute the `app` executable to open your application.
+     ```bash
+     cd dist
+     ./app
+     ```
+   - Alternativley:
+      - Double click on the `app` in the `dist` folder, and your application will open.
 
 ---
 

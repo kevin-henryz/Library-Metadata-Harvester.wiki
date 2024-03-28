@@ -39,6 +39,8 @@
 6. **Open the Application:**
    - Double click on the `app` in the `dist` folder, and your application will open.
 
+---
+
 #### Windows
 
 1. **Install Python 3:**
@@ -74,6 +76,8 @@
 
 6. **Open the Application:**
    - Navigate to the `dist` folder in File Explorer, and double click on the `app` executable to open your application.
+
+---
 
 #### Linux
 

@@ -8,6 +8,9 @@
 ## Step-by-Step Usage Instructions
 - Here you will find the step-by-step instructions on how to navigate and use the Library Metadata Harvester GUI to search for your metadata and print it to a TSV output file.
 
+---
+
+### **Step 0: Main Interface**
 This is the main interface you will see when you open up the application
 
 ![screenshot of main interface](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/main-interface.png?raw=true)

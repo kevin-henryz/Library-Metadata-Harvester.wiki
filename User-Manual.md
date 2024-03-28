@@ -66,7 +66,7 @@ You can click on a target to highlight it and move it up or down using the butto
 
 ### Step 5b: Confirm your priority list
 
-When you are satisfied with your prioritized targets, click to save the list order.
+When you are satisfied with your prioritized targets, click **confirm** to save the list order.
 
 ![screenshot of the confirm button](https://github.com/kevin-henryz/Library-Metadata-Harvester/assets/92609358/0fc41f53-1f44-4914-96bf-d2119275f4e8)
 
@@ -82,7 +82,7 @@ Once the search has begun, you will be able to see the progress and elapsed time
 
 ![screenshot of the searching interface](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/searching-interface.png?raw=true)
 
-If you would like to stop the search, click the button. The data retrieved up to that point will be saved to the database and already printed to your output file.
+If you would like to stop the search, click the **Stop Search** button. The data retrieved up to that point will be saved to the database and already printed to your output file.
 
 ---
 

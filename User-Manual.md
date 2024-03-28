@@ -22,6 +22,15 @@ The input type your file contains should match your selected input type from *St
 
 ![screenshot of where to select input file location](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/browse-input-file.png?raw=true)
 
+The format of the file should be one input identifier per line, without any whitespaces or extra characters. For example:
+```
+9783540287261
+9781786345080
+9786610147748
+9781402021565
+9781009004619
+```
+
 ---
 
 ### Step 3: Select outputs to be displayed on your TSV file
@@ -91,3 +100,28 @@ If you would like to stop the search, click the **Stop Search** button. The data
 ![screenshot of search completed popup notification](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/search-completed.png?raw=true)
 
 Upon completion of the search, you will receive a pop-up notification. All data found will be printed to your output file and saved in the database.
+
+## GUI Feature Descriptions
+
+### Input File Types
+- The Library Metadata Harvester supports two input file types: ISBN and OCN. 
+- Choose the appropriate input file type based on the identifiers you have available.
+
+### Choice of Output Data
+- You may choose which data you would like displayed on your output file. 
+- The four fields are ISBN, OCN, LCCN, and LCCN-SOURCE. 
+- Your input data type will automatically selected, and then you must choose 1 to 3 additional choices.
+
+### TSV Output File
+- The application generates a TSV (Tab-Separated Values) output file containing the metadata retrieved from the search.
+- Each metadata entry is separated by tabs for easy viewing and manipulation in spreadsheet software.
+
+### Logging
+- The Library Metadata Harvester logs important events and errors that occur during the search process.
+- You can open the log with the `Open Log` button, and it will show you the log data from you past search.
+- Log files provide valuable information for troubleshooting and debugging.
+
+### Prioritize Search Targets
+- Users have the option to prioritize search targets, specifying the order in which the application searches for metadata.
+- This feature allows users to customize the search process based on their preferences or specific requirements.
+

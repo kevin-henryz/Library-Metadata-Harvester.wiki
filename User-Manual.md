@@ -1,5 +1,9 @@
 # User Manual
-- Here you will find [Step-by-Step Instructions](https://github.com/kevin-henryz/Library-Metadata-Harvester/wiki/User-Manual#step-by-step-usage-instructions) on how to use this program, as well as the [Interface Feature Descriptions](https://github.com/kevin-henryz/Library-Metadata-Harvester/wiki/User-Manual#gui-feature-descriptions) to explain a little more about the features you see in this program.
+
+- Welcome to the User Manual for the Library Metadata Harvester. Below, you'll find step-by-step instructions on how to use this program effectively.
+
+    - [Step-by-Step Instructions](https://github.com/kevin-henryz/Library-Metadata-Harvester/wiki/User-Manual#step-by-step-usage-instructions): Detailed guidance on using the program.
+    - [Interface Feature Descriptions](https://github.com/kevin-henryz/Library-Metadata-Harvester/wiki/User-Manual#gui-feature-descriptions): Explanation of the program's interface features.
 
 ## Step-by-Step Usage Instructions
 - Here you will find the step-by-step instructions on how to navigate and use the Library Metadata Harvester GUI to search for your metadata and print it to a TSV output file.
@@ -10,9 +14,8 @@ This is the main interface you will see when you open up the application
 
 ---
 
-### Step 1: Select input file type
-
-Choose either **ISBN** or **OCN**, depending on what your input file will contain.
+### **Step 1: Select Input File Type**
+Choose between **ISBN** or **OCN** depending on your input file's content.
 
 ![screenshot of where to select input file type](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/input-file-type.png?raw=true)
 
@@ -20,11 +23,11 @@ Choose either **ISBN** or **OCN**, depending on what your input file will contai
 
 ### Step 2: Select input file location
 
-The input type your file contains should match your selected input type from *Step 1*.
+Ensure the input file type matches the selection made in Step 1.
 
 ![screenshot of where to select input file location](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/browse-input-file.png?raw=true)
 
-The format of the file should be one input identifier per line, without any whitespaces or extra characters. For example:
+- File format: One identifier per line without extra characters. For example:
 ```
 9783540287261
 9781786345080
@@ -35,39 +38,35 @@ The format of the file should be one input identifier per line, without any whit
 
 ---
 
-### Step 3: Select outputs to be displayed on your TSV file
+### **Step 3: Select Outputs for TSV File**
 
-The input file type is chosen by default; you must choose *at least one* other output.
+Choose desired output options for the TSV file.
 
 ![screenshot of output options](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/output-options.png?raw=true)
 
+- The input file type is chosen by default; you must choose *at least one* other output.
+
 ---
 
-### Step 4: Select output file location
+### **Step 4: Select Output File Location**
 
-You may create both your desired output file name and location in this step.
+Specify the output file name and location.
 
 ![screenshot of choose output button](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/choose-output-file-button.png?raw=true)
 
----
-
-### Step 4a: Choose or create output file
-
-Save your choice and you will be returned to the main interface.
-
-![screenshot of choosing your output location](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/select-output-location.png?raw=true)
+- Create or choose an output file, and save your choice
 
 ---
 
-### Step 5: Set your search priority list
+### **Step 5: Set Search Priority List**
 
-If you would like to specify an order, choose this option. If you choose to skip this step, the program will still search in the default order.
+Customize the order of search targets, if needed. If you choose to skip this step, the program will still search in the default order.
 
 ![screenshot of set searching priority button](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/set-searching-priority-button.png?raw=true)
 
 ---
 
-### Step 5a: Select desired target to move up or down the priority list
+### **Step 5a: Move Targets to Desired Position**
 
 You can click on a target to highlight it and move it up or down using the buttons found on the bottom of the window.
 
@@ -75,7 +74,7 @@ You can click on a target to highlight it and move it up or down using the butto
 
 ---
 
-### Step 5b: Confirm your priority list
+### **Step 5b: Confirm Priority List**
 
 When you are satisfied with your prioritized targets, click **confirm** to save the list order.
 
@@ -83,21 +82,22 @@ When you are satisfied with your prioritized targets, click **confirm** to save 
 
 ---
 
-### Step 6: Begin search
+### **Step 6: Begin Search**
 
-You can now begin your search by clicking.
+Initiate the search process.
 
 ![screenshot of start search button](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/start-search.png?raw=true)
 
-Once the search has begun, you will be able to see the progress and elapsed time.
+- The search process will monitor progress and elapsed time.
+- Click **Stop Search** to halt the search.
 
 ![screenshot of the searching interface](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/searching-interface.png?raw=true)
 
-If you would like to stop the search, click the **Stop Search** button. The data retrieved up to that point will be saved to the database and already printed to your output file.
+- If you choose to stop the search, the data retrieved up to that point will be saved to the database and already printed to your output file.
 
 ---
 
-### Step 7: Search completed
+### **Step 7: Search Completed**
 
 ![screenshot of search completed popup notification](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/search-completed.png?raw=true)
 
@@ -126,4 +126,8 @@ Upon completion of the search, you will receive a pop-up notification. All data 
 ### Prioritize Search Targets
 - Users have the option to prioritize search targets, specifying the order in which the application searches for metadata.
 - This feature allows users to customize the search process based on their preferences or specific requirements.
+
+### Program Flow
+- The collected data is written to the database and your TSV file in real time.
+- If you choose to stop to search, or if there is an unforseen problem, such as a power outage, your data up to that point is already saved.
 

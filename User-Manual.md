@@ -1,6 +1,6 @@
 
 ## Step-by-Step Instructions
-- Here you will find the step-by-step instructions on how to navigate and use the Library Metadata Harvester GUI to search and for your metadata and print it to a TSV output file.
+- Here you will find the step-by-step instructions on how to navigate and use the Library Metadata Harvester GUI to search for your metadata and print it to a TSV output file.
 
 This is the main interface you will see when you open up the application
 

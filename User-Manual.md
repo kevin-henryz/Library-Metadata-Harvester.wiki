@@ -1,5 +1,6 @@
 # User Manual
-- Here you will find ![Step-by-step instructions](https://github.com/kevin-henryz/Library-Metadata-Harvester/wiki/User-Manual/_edit#step-by-step-usage-instructions) to 
+- Here you will find [Step-by-Step Instructions](https://github.com/kevin-henryz/Library-Metadata-Harvester/wiki/User-Manual#step-by-step-usage-instructions) on how to use this program, as well as the [Interface Feature Descriptions](https://github.com/kevin-henryz/Library-Metadata-Harvester/wiki/User-Manual#gui-feature-descriptions) to explain a little more about the features you see in this program.
+
 ## Step-by-Step Usage Instructions
 - Here you will find the step-by-step instructions on how to navigate and use the Library Metadata Harvester GUI to search for your metadata and print it to a TSV output file.
 
@@ -110,7 +111,7 @@ Upon completion of the search, you will receive a pop-up notification. All data 
 
 ### Choice of Output Data
 - You may choose which data you would like displayed on your output file. 
-- The four fields are ISBN, OCN, LCCN, and LCCN-SOURCE. 
+- The four fields are ISBN, OCN, LCCN, and LCCN-Source. 
 - Your input data type will automatically selected, and then you must choose 1 to 3 additional choices.
 
 ### TSV Output File

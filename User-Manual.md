@@ -1,5 +1,6 @@
-
-## Step-by-Step Instructions
+# User Manual
+- Here you will find ![Step-by-step instructions](https://github.com/kevin-henryz/Library-Metadata-Harvester/wiki/User-Manual/_edit#step-by-step-usage-instructions) to 
+## Step-by-Step Usage Instructions
 - Here you will find the step-by-step instructions on how to navigate and use the Library Metadata Harvester GUI to search for your metadata and print it to a TSV output file.
 
 This is the main interface you will see when you open up the application

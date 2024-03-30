@@ -2,8 +2,11 @@
 ### Compatibility
 
 - **MacOS**
+    - Versions: 
 - **Windows**
+    - Versions:
 - **Linux**
+    - Versions:
 
 ### Target Information
 Currently none of the targets in this program are using an API key.

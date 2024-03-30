@@ -8,6 +8,8 @@
 ### Target Information
 Currently none of the targets in this program are using an API key.
 
+---
+
 ### Extension or Modification of Targets
 
 #### Adding an API Target
@@ -92,10 +94,17 @@ class NewWebscrapingTargetAPI(BaseScraping):
         self.catalog_data = vd.optimize_dictionary(self.catalog_data)  # validates dictionary
         return {k.lower(): v for k, v in self.catalog_data.items()}  # returns validated dictionary
 ```
+---
 
 ### Validation Method
 
 The validation method can be found at `src/util/dictonaryValidationMethod.py`. It takes in a dictionary, cleans, validates, and chooses the optimal choice for each key's value.
 
 ---
+
+### Database
+
+Database is SQLite3
+
+![screenshot of database schema](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/db-lmh.png?raw=true)
 

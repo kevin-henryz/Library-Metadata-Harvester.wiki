@@ -1,12 +1,16 @@
-## Compatibility
+## Technical Overview
+### Compatibility
 
-### MacOS
-### Windows
-### Linux
+- **MacOS**
+- **Windows**
+- **Linux**
 
-## Extension
-### Adding an API Target
-All the API targets are located in the `src/apis` directory. Each target class will extend from class Base API and must contain two methods, `fetch_metadata()` and `parse_response()`
+### Extending or Modification of Targets
+
+#### Adding an API Target
+
+All the API targets are located in the `src/apis` directory. Each target class will extend from class `BaseAPI` and must contain two methods, `fetch_metadata()` and `parse_response()`.
+
 ```python
 class BaseAPI:
     def fetch_metadata(self, identifier, input_type):
@@ -16,7 +20,7 @@ class BaseAPI:
         raise NotImplementedError
 ```
 
-Each new target must be defined by a new class and inherit BaseAPI and must export a dictionary. Example:
+Each new target must be defined by a new class and inherit `BaseAPI`. It must export a dictionary. Example:
 
 ```python
 class NewTargetAPI(BaseAPI):
@@ -39,14 +43,13 @@ class NewTargetAPI(BaseAPI):
 
     def parse_response(self, response, identifier, input_type):
         . . .
-        self.catalog_data = vd.optimize_dictionary(self.catalog_data)  // validates dictionary
-        return {k.lower(): v for k, v in self.catalog_data.items()}  // returns validated dictionary
+        self.catalog_data = vd.optimize_dictionary(self.catalog_data)  # validates dictionary
+        return {k.lower(): v for k, v in self.catalog_data.items()}  # returns validated dictionary
 ```
 
+#### Adding a Webscraping Target
 
-
-### Adding a Webscraping Target
-All the Webscraping targets are located in the `src/webScraping` directory. Each target class will extend from class `BaseScraping` and must contain two methods, `fetch_metadata()` and `parse_response()`
+All the Webscraping targets are located in the `src/webScraping` directory. Each target class will extend from class `BaseScraping` and must contain two methods, `fetch_metadata()` and `parse_response()`.
 
 ```python
 class BaseScraping:
@@ -62,7 +65,7 @@ class BaseScraping:
             return False
 ```
 
-Each new target must be defined by a new class and inherit `BaseScraping` and must export a dictionary. Example:
+Each new target must be defined by a new class and inherit `BaseScraping`. It must export a dictionary. Example:
 
 ```python
 class NewWebscrapingTargetAPI(BaseScraping):
@@ -83,14 +86,13 @@ class NewWebscrapingTargetAPI(BaseScraping):
 
     def parse_response(self, response, identifier, input_type):
         . . .
-        self.catalog_data = vd.optimize_dictionary(self.catalog_data)  // validates dictionary
-        return {k.lower(): v for k, v in self.catalog_data.items()}  // returns validated dictionary
+        self.catalog_data = vd.optimize_dictionary(self.catalog_data)  # validates dictionary
+        return {k.lower(): v for k, v in self.catalog_data.items()}  # returns validated dictionary
 ```
 
+### Validation Method
 
-## Validation method
-The validation method can be found at `src/util/dictonaryValidationMethod.py`
-It takes in a dictionary; cleans, validates, and chooses optimal choice for each key's value. 
+The validation method can be found at `src/util/dictonaryValidationMethod.py`. It takes in a dictionary, cleans, validates, and chooses the optimal choice for each key's value.
 
-
+---
 

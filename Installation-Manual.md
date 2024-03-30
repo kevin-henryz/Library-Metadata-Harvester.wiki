@@ -19,9 +19,9 @@
    - Open Terminal and use the `cd` command to navigate to the root directory of the project.
    - For example, if it is located on your `Desktop`, in the terminal you would enter:
      ```bash
-     cd ~/Desktop/<file-name>
+     cd ~/Desktop/<project-folder-name>
      ```
-     replacing `<file-name>` with the name of the project folder.
+     replacing `<project-folder-name>` with the name of the project folder.
 
 4. **Install Python Dependencies:**
    - Run the following command to install the necessary Python dependencies:
@@ -63,9 +63,9 @@
    - Open Command Prompt (cmd) and use the `cd` command to navigate to the root directory of the project.
    - For example, if it is located on your `Desktop`, in the command prompt you would enter:
      ```bash
-     cd C:\Users\YourUsername\Desktop\<file-name>
+     cd C:\Users\YourUsername\Desktop\<project-folder-name>
      ```
-     replacing `<file-name>` with the name of the project folder.
+     replacing `<project-folder-name>` with the name of the project folder.
 
 4. **Install Python Dependencies:**
    - Run the following command to install the necessary Python dependencies:
@@ -105,9 +105,9 @@
    - Open a terminal and use the `cd` command to navigate to the root directory of the project.
    - For example, if it is located on your `Desktop`, in the terminal you would enter:
      ```bash
-     cd ~/Desktop/<file-name>
+     cd ~/Desktop/<project-folder-name>
      ```
-     replacing `<file-name>` with the name of the project folder.
+     replacing `<project-folder-name>` with the name of the project folder.
 
 4. **Install Python Dependencies:**
    - Run the following command to install the necessary Python dependencies using pip:

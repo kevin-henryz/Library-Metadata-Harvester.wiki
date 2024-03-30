@@ -2,23 +2,26 @@
 
 - Welcome to the User Manual for the Library Metadata Harvester. Below, you'll find step-by-step instructions on how to use this program effectively.
 
-    - [Tips and Recommendations](https://github.com/kevin-henryz/Library-Metadata-Harvester/wiki/User-Manual#tips-and-recommendations): 
+    - [Tips and Recommendations](https://github.com/kevin-henryz/Library-Metadata-Harvester/wiki/User-Manual#tips-and-recommendations): Some information you may find useful when exploring this program.
     - [Step-by-Step Instructions](https://github.com/kevin-henryz/Library-Metadata-Harvester/wiki/User-Manual#step-by-step-usage-instructions): Detailed guidance on using the program.
     - [Interface Feature Descriptions](https://github.com/kevin-henryz/Library-Metadata-Harvester/wiki/User-Manual#gui-feature-descriptions): Explanation of the program's interface features.
 
+---
+
 ## Tips and Recommendations
-    - Including OCN in your requested metadata for the output file is likely to slow down the progress. 
-    - Currently the following targets are not returning OCN:
-        - Columbia
-        - Cornell
-        - Duke
-        - Indiana
-    - API targets are must faster at searching for results than Webscraping targets.
+
+When using the Library Metadata Harvester, consider the following tips and recommendations for optimal performance:
+
+- **Including OCN with Metadata**: While including OCN in your requested metadata output, it may slow down the progress of the harvester.
+  
+- **Targets Not Returning OCN**: Note that targets Columbia, Cornell, Duke, and Indiana do not currently return OCN.
+
+- **API Targets vs. Webscraping Targets**: API targets typically offer faster search results compared to webscraping targets. Consider this when choosing search options.
+
+---
 
 ## Step-by-Step Usage Instructions
 - Here you will find the step-by-step instructions on how to navigate and use the Library Metadata Harvester GUI to search for your metadata and print it to a TSV output file.
-
----
 
 ### **Step 0: Main Interface**
 This is the main interface you will see when you open up the application

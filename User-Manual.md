@@ -1,4 +1,4 @@
-# User Manual
+# Getting Started
 
 - Welcome to the User Manual for the Library Metadata Harvester. Below, you'll find step-by-step instructions on how to use this program effectively.
 

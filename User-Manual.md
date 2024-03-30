@@ -2,8 +2,18 @@
 
 - Welcome to the User Manual for the Library Metadata Harvester. Below, you'll find step-by-step instructions on how to use this program effectively.
 
+    - [Tips and Recommendations](): 
     - [Step-by-Step Instructions](https://github.com/kevin-henryz/Library-Metadata-Harvester/wiki/User-Manual#step-by-step-usage-instructions): Detailed guidance on using the program.
     - [Interface Feature Descriptions](https://github.com/kevin-henryz/Library-Metadata-Harvester/wiki/User-Manual#gui-feature-descriptions): Explanation of the program's interface features.
+
+## Tips and Recommendations:
+    - Including OCN in your requested output file can potentially slow down the progress. 
+    - Currently the following targets are not returning OCN:
+        - Columbia
+        - Cornell
+        - Duke
+        - Indiana
+    - API targets are must faster at searching foir results than Webscraping targets.
 
 ## Step-by-Step Usage Instructions
 - Here you will find the step-by-step instructions on how to navigate and use the Library Metadata Harvester GUI to search for your metadata and print it to a TSV output file.

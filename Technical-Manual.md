@@ -5,7 +5,10 @@
 - **Windows**
 - **Linux**
 
-### Extending or Modification of Targets
+### Target Information
+Currently none of the targets in this program are using an API key.
+
+### Extension or Modification of Targets
 
 #### Adding an API Target
 

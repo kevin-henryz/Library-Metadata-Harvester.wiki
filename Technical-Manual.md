@@ -10,6 +10,10 @@
 
 ### Target Information
 Currently none of the targets in this program are using an API key.
+- **APIs**
+    - Harvard, Library of Congress, Open Library, Google Books (partial returns) 
+- **Webscraping**
+    - Columbia, Cornell, Duke, Indiana, Johns Hopkins, North Carolina State, Pennsylvania State, Stanford, Yale
 
 ---
 

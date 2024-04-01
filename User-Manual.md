@@ -52,19 +52,26 @@ Choose desired output options for the TSV file. The input file type is chosen by
 ---
 
 ### **Step 4: Select Output File Location**
-Specify the output file name and location. Create or choose an output file, and save your choice.
+Specify the output file name and location by clicking **`Choose Output File`** button. Create or choose an output file, and save your choice.
 
 ---
 
 ### **Step 5: Set Search Priority List**
-Customize the order of search targets, if needed. If you choose to skip this step, the program will still search in the default order.
+Customize the order of search targets, if needed, but selecting **`Set Searching Priority`** button. If you choose to skip this step, the program will still search in the default order.
+
+---
+
+### **Step 5a: Move Targets to Desired Position**
+Within this step, you can move targets to your desired position by using the buttons provided. The left window displays 'Selected Sources', and the right window displays 'Unused Sources'.
+
+![Priority List Interface](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/priority-list-popup.png?raw=true)
 
 ---
 
 ### **Step 6: Begin Search**
-Initiate the search process. The search process will monitor progress and elapsed time. Click **Stop Search** to halt the search.
+Initiate the search process by clicking **`Start Search`**. The search process will monitor progress and elapsed time. Click **`Stop Search`** to halt the search.
 
-![Start Search Button](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/start-search.png?raw=true)
+![Searchin Interface](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/searching-interface.png?raw=true)
 
 ---
 
@@ -75,24 +82,9 @@ Upon completion of the search, you will receive a pop-up notification. All data 
 
 ---
 
-### **Step 5a: Move Targets to Desired Position**
-Within this step, you can move targets to your desired position by using the buttons provided. The left window displays 'Used Sources', and the right window displays 'Unused Sources'.
+After the search is complete, you can check the log by clicking **`Open Log`** and see your output file by clicking **`Open Output File`**.
 
-![Priority List Interface](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/priority-list-popup.png?raw=true)
-
----
-
-### **Step 5b: Confirm Priority List**
-Once you're satisfied with your prioritized targets, click `Confirm` to save the list order.
-
----
-
-### **Step 6: Begin Search**
-Repeat Step 6 to start the search process.
-
----
-
-These instructions should guide you through using the Library Metadata Harvester GUI effectively. If you encounter any issues, please refer to the respective steps or seek further assistance.
+If you would like to clear the log, select **`Clear Log`**
 
 
 ## GUI Feature Descriptions

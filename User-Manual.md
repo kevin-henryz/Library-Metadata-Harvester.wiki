@@ -69,10 +69,13 @@ Within this step, you can move targets to your desired position by using the but
 ---
 
 ### **Step 6: Begin Search**
-Initiate the search process by clicking **`Start Search`**. The search process will monitor progress and elapsed time. Click **`Stop Search`** to halt the search.
+Initiate the search process by clicking **`Start Search`**. The search process will monitor progress and elapsed time. 
 
-![Searchin Interface](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/searching-interface.png?raw=true)
+![Searching Interface](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/searching-interface.png?raw=true)
 
+Click **`Stop Search`** to halt the search. Your progress up until then is saved and already in the database/on the output file.
+
+![Stop Search Popup](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/stop-search-popup.png?raw=true)
 ---
 
 ### **Step 7: Search Completed**

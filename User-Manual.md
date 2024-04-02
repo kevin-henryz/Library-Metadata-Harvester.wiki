@@ -100,16 +100,18 @@ If you would like to clear the log, select **`Clear Log`**
 
 ### TSV Output File
 - The application generates a TSV (Tab-Separated Values) output file containing the metadata retrieved from the search.
-- Each metadata entry is separated by tabs for easy viewing and manipulation in spreadsheet software.
 
 ### Logging
 - The Library Metadata Harvester logs important events and errors that occur during the search process.
-- You can open the log with the `Open Log` button, and it will show you the log data from you past search.
-- Log files provide valuable information for troubleshooting and debugging.
+- You can open the log with the `Open Log` button, and it will show you the log data from your past searches.
+- You can leave it open to see live log updates as the search is running.
+- If you would like to permanently clear the log, click the **`Clear Log`** button.
+
 
 ### Prioritize Search Targets
-- Users have the option to prioritize search targets, specifying the order in which the application searches for metadata.
-- This feature allows users to customize the search process based on their preferences or specific requirements.
+- Users have the option to prioritize search targets, specifying which targets, and the order in which they are searched for metadata.
+- You may add or remove targets from your list.
+- The list you choose will stay as the default until you chang it again. 
 
 ### Program Flow
 - The collected data is written to the database and your TSV file in real time.

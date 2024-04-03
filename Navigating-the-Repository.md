@@ -1,7 +1,7 @@
 
-## Main Screen
+## Root-Level Repository View
 
-Upon opening the repository, the user should open up (on the main branch) to the following files and folders:
+Upon opening the repository, the user should open up (on the main branch) to the following root-level repository view:
 
 ![Main Screen](https://github.com/kevin-henryz/Library-Metadata-Harvester/assets/104286064/e4889443-74b9-4abf-ad6e-35a58aabe603)
 

@@ -63,7 +63,7 @@ class NewTargetAPI(BaseAPI):
 
 #### Adding a Webscraping Target
 
-All the Webscraping targets are located in the `src/webScraping` directory. Each target class will extend from class `BaseScraping` and must contain two methods, `fetch_metadata()` and `parse_response()`.
+All the Webscraping targets are located in the `src/webScraping` directory. Each target class will extend from class `BaseScraping` and must contain two methods, `fetch_metadata()` and `is_online()`.
 
 ```python
 class BaseScraping:
@@ -98,10 +98,7 @@ class NewWebscrapingTargetAPI(BaseScraping):
         return self.parse_response(response, identifier, input_type)
 
 
-    def parse_response(self, response, identifier, input_type):
-        . . .
-        self.catalog_data = vd.optimize_dictionary(self.catalog_data)  # validates dictionary
-        return {k.lower(): v for k, v in self.catalog_data.items()}  # returns validated dictionary
+    def is_online()
 ```
 ---
 

@@ -43,9 +43,6 @@ After inserting these paths, you can import modules from these directories using
 
 --- 
 
-## Program Flow 'app.py'
-Here is a general overview of the functions that drive this program, starting with `start_search()`
-
 ### Function List:
 
 - **start_search()**:

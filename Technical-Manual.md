@@ -119,7 +119,8 @@ The validation method can be found at `src/util/dictonaryValidationMethod.py`. I
 
 **macOS (Darwin)**:
 
-* Data is located in the Application Support directory:``` /Users/[YourUsername]/Library/Application Support/LibraryMetadataHarvester```
+* Data is located in the Application Support directory:``` /Users/[YourUsername]/Library/Application
+Support/LibraryMetadataHarvester```
 
 **Linux and Unix-like OSes**:
 

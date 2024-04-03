@@ -54,4 +54,4 @@ Upon opening the repository, the user should open up (on the main branch) to the
 
 &emsp;&emsp;**databaseManager.py**: Contains the python code for helping our application interact with its database. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;**webScraping**: A directory containing all API classes, and a base API class which the other classes provide a concrete &nbsp;&nbsp;&nbsp;&nbsp;implementation for. 
+&nbsp;&nbsp;&nbsp;&nbsp;**apis**: A directory containing all API classes, and a base API class which the other classes provide a concrete &nbsp;&nbsp;&nbsp;&nbsp;implementation for. 

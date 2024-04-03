@@ -114,7 +114,7 @@ If you would like to clear the log, select **`Clear Log`**
 ### Prioritize Search Targets
 - Users have the option to prioritize search targets, specifying which targets, and the order in which they are searched for metadata.
 - You may add or remove targets from your list.
-- The list you choose will stay as the default until you chang it again. 
+- The list you choose will stay as the default until you change it again. 
 
 ### Program Flow
 - The collected data is written to the database and your TSV file in real time.

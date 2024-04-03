@@ -113,6 +113,38 @@ The validation method can be found at `src/util/dictonaryValidationMethod.py`. I
 
 ### Database
 
+**Windows**:
+
+* Data is stored in the AppData folder:``` C:\Users\[YourUsername]\AppData\Roaming\LibraryMetadataHarvester```
+
+**macOS (Darwin)**:
+
+* Data is located in the Application Support directory:``` /Users/[YourUsername]/Library/Application Support/LibraryMetadataHarvester```
+
+**Linux and Unix-like OSes**:
+
+* Files are stored in a hidden directory in the user's home folder: ```/home/[YourUsername]/.LibraryMetadataHarvester```
+
+These paths represent the default locations where the application's data files are kept
+
+
+This is the function that chooses the directory for data files in ```app.py```
+
+```python
+    def get_app_data_directory(self):
+        """Get the path to the application's data directory."""
+        if platform.system() == "Windows":
+            app_data_path = Path(os.getenv('APPDATA')) / 'LibraryMetadataHarvester'
+        elif platform.system() == "Darwin":
+            app_data_path = Path.home() / 'Library' / 'Application Support' / 'LibraryMetadataHarvester'
+        else:  # Linux and other Unix-like OSes
+            app_data_path = Path.home() / '.LibraryMetadataHarvester'
+
+        app_data_path.mkdir(parents=True, exist_ok=True)
+        return app_data_path
+
+```
+
 Database is SQLite3
 
 ![screenshot of database schema](https://github.com/kevin-henryz/Library-Metadata-Harvester/blob/docs/wiki-images/docs/images/db-lmh.png?raw=true)

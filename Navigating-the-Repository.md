@@ -43,7 +43,9 @@ After inserting these paths, you can import modules from these directories using
 
 --- 
 
-### Function List:
+## General Program Flow
+
+### Function List
 
 - **start_search()**:
   Validates output options and starts the search process.

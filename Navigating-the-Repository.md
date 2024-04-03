@@ -28,7 +28,7 @@ Upon opening the repository, the user should open up (on the main branch) to the
 
 &emsp;&emsp;**smallISBN.txt, isbn-test.txt, and ocn-test.txt**: Text files containing a small sample of some ISBNs/OCNs.
 
-&emsp;&emsp;**'Sample ISBN.txt' and 'Sample OCN.txt'**: Text files containing a large sample of ISBNs/OCNs. This is what realistic input into the application looks like.
+&emsp;&emsp;**'Sample ISBN.txt' and 'Sample OCN.txt'**: Text files containing a large sample of ISBNs/OCNs. This is what realistic &emsp;&emsp;input into the application looks like.
 
 &emsp;&emsp;**out.tsv**: A sample of what an output .tsv file may look like after running the application with multiple sources selected. 
 
@@ -38,7 +38,7 @@ Upon opening the repository, the user should open up (on the main branch) to the
 
 &nbsp;&nbsp;&nbsp;&nbsp;**app.py**: Application source code. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;**webScraping**: A directory containing all web scraping classes, and a base web scraping class which the other classes provide a concrete implementation for.
+&nbsp;&nbsp;&nbsp;&nbsp;**webScraping**: A directory containing all web scraping classes, and a base web scraping class which the other classes &nbsp;&nbsp;&nbsp;&nbsp;provide a concrete implementation for.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**util**:
 
@@ -54,4 +54,4 @@ Upon opening the repository, the user should open up (on the main branch) to the
 
 &emsp;&emsp;**databaseManager.py**: Contains the python code for helping our application interact with its database. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;**webScraping**: A directory containing all API classes, and a base API class which the other classes provide a concrete implementation for. 
+&nbsp;&nbsp;&nbsp;&nbsp;**webScraping**: A directory containing all API classes, and a base API class which the other classes provide a concrete &nbsp;&nbsp;&nbsp;&nbsp;implementation for. 
